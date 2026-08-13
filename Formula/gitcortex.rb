@@ -1,25 +1,25 @@
 class Gitcortex < Formula
   desc "Git-aware code knowledge graph — incremental AST indexing on every commit, MCP server for AI assistants"
   homepage "https://github.com/bharath03-a/GitCortex"
-  version "0.7.0"
+  version "0.7.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/bharath03-a/GitCortex/releases/download/v0.7.0/gitcortex-aarch64-apple-darwin.tar.xz"
-      sha256 "b7bbedc04bd78b2caab0e3180902600168a6a14d565662d23ad2872f77e874c1"
+      url "https://github.com/bharath03-a/GitCortex/releases/download/v0.7.1/gitcortex-aarch64-apple-darwin.tar.xz"
+      sha256 "dd2c4cd987d5b11ecb3284cb43163c0036c6666286b40c675b37a0f244f9c2bc"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bharath03-a/GitCortex/releases/download/v0.7.0/gitcortex-x86_64-apple-darwin.tar.xz"
-      sha256 "5f3784d240b5ec4b4d1ea1b128fb6133733130c22d080b609ba3cbb797ba0e5f"
+      url "https://github.com/bharath03-a/GitCortex/releases/download/v0.7.1/gitcortex-x86_64-apple-darwin.tar.xz"
+      sha256 "fd7af09756573bbaa4d0ab8626792ee1372e8846563bee38e345ef8f2093310d"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/bharath03-a/GitCortex/releases/download/v0.7.0/gitcortex-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "e7b1c9ded6041ddf3e5a962d104c30097e6d84e7bd327a61322b29be137c59fd"
+      url "https://github.com/bharath03-a/GitCortex/releases/download/v0.7.1/gitcortex-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "5efa03613dd03584e793b6b322155ca00e49a471a2cf6c350de6c3593375e741"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bharath03-a/GitCortex/releases/download/v0.7.0/gitcortex-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "437097313aec7f8be25fbf24a86860b10fbe849579ebf40d5b803ea55facfa90"
+      url "https://github.com/bharath03-a/GitCortex/releases/download/v0.7.1/gitcortex-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "64f5c17202e5ef0a23c2928bd1aa145186d074f2c885c185bb865f19ea0ffa51"
     end
   end
   license "MIT"
@@ -47,18 +47,10 @@ class Gitcortex < Formula
   end
 
   def install
-    if OS.mac? && Hardware::CPU.arm?
-      bin.install "gcx"
-    end
-    if OS.mac? && Hardware::CPU.intel?
-      bin.install "gcx"
-    end
-    if OS.linux? && Hardware::CPU.arm?
-      bin.install "gcx"
-    end
-    if OS.linux? && Hardware::CPU.intel?
-      bin.install "gcx"
-    end
+    bin.install "gcx" if OS.mac? && Hardware::CPU.arm?
+    bin.install "gcx" if OS.mac? && Hardware::CPU.intel?
+    bin.install "gcx" if OS.linux? && Hardware::CPU.arm?
+    bin.install "gcx" if OS.linux? && Hardware::CPU.intel?
 
     install_binary_aliases!
 
