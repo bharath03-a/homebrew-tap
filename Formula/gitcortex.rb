@@ -1,25 +1,25 @@
 class Gitcortex < Formula
   desc "Git-aware code knowledge graph — incremental AST indexing on every commit, MCP server for AI assistants"
   homepage "https://github.com/bharath03-a/GitCortex"
-  version "0.7.3"
+  version "0.7.5"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/bharath03-a/GitCortex/releases/download/v0.7.3/gitcortex-aarch64-apple-darwin.tar.xz"
-      sha256 "f3b97d7bf60a9b33506e16ea6c16002ed53dda06957d7422e2368ec83878f6a2"
+      url "https://github.com/bharath03-a/GitCortex/releases/download/v0.7.5/gitcortex-aarch64-apple-darwin.tar.xz"
+      sha256 "a682eae8858f3003015ff97547719499caeb2438b4eb3cd879b263db456867d9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bharath03-a/GitCortex/releases/download/v0.7.3/gitcortex-x86_64-apple-darwin.tar.xz"
-      sha256 "bc3809011222ab77ee82388a352f7d1b2e7071f5d92d6950ad28ff8b57a56638"
+      url "https://github.com/bharath03-a/GitCortex/releases/download/v0.7.5/gitcortex-x86_64-apple-darwin.tar.xz"
+      sha256 "c76322827d9fa80a1139e4dbc6979f8bd18ca933f9b59f7fd6f359d374c83b2a"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/bharath03-a/GitCortex/releases/download/v0.7.3/gitcortex-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "ac85e75241ec3760e26b137f9b6da79885b7a86776d76a0f2a7954e6d3fddba4"
+      url "https://github.com/bharath03-a/GitCortex/releases/download/v0.7.5/gitcortex-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "3d87c8b621c5080a3462bd8c570eb9ddb6189dfb03e750c11e10219147f58b75"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bharath03-a/GitCortex/releases/download/v0.7.3/gitcortex-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "ef565cdf6ec14178b972f588b25208ec33c65c4e2ddae5092a618c831ca70b8e"
+      url "https://github.com/bharath03-a/GitCortex/releases/download/v0.7.5/gitcortex-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "905d9c40b40ca263e88e512ecb701b1890d25a5916713fc372722ffed81d4a5a"
     end
   end
   license "MIT"
