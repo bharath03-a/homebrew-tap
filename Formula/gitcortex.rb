@@ -1,35 +1,35 @@
 class Gitcortex < Formula
   desc "Git-aware code knowledge graph — incremental AST indexing on every commit, MCP server for AI assistants"
   homepage "https://github.com/bharath03-a/GitCortex"
-  version "0.7.6"
+  version "0.8.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/bharath03-a/GitCortex/releases/download/v0.7.6/gitcortex-aarch64-apple-darwin.tar.xz"
-      sha256 "a5d82ff9019b2ceb609a881faef05440b9585a6c4d38b522a3873791dd7275f2"
+      url "https://github.com/bharath03-a/GitCortex/releases/download/v0.8.0/gitcortex-aarch64-apple-darwin.tar.xz"
+      sha256 "0bc28cede9998f8460bbe707c0a120278cac9b56a04a35315c1f02fc9486f828"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bharath03-a/GitCortex/releases/download/v0.7.6/gitcortex-x86_64-apple-darwin.tar.xz"
-      sha256 "c23ffc41b2032d60201bd43ae8e7ebd98a017899dd39a7e2268981408f7ee45e"
+      url "https://github.com/bharath03-a/GitCortex/releases/download/v0.8.0/gitcortex-x86_64-apple-darwin.tar.xz"
+      sha256 "c5b79d03ae45beee68a470134499c99599bb33ab0fec3a210a45f2e3acfc53c2"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/bharath03-a/GitCortex/releases/download/v0.7.6/gitcortex-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "92ad7439918fa093927e5c990a6980cdaef4a100a45ae38254c0ee589a2642c6"
+      url "https://github.com/bharath03-a/GitCortex/releases/download/v0.8.0/gitcortex-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "516cc6a550d6921cc056a574f0c398091120d27f27abfc59177d332d5a652b47"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bharath03-a/GitCortex/releases/download/v0.7.6/gitcortex-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "559d3331ed942d5ad36eac3287b6c17dd57ad361c1535028f59b703a135cc5db"
+      url "https://github.com/bharath03-a/GitCortex/releases/download/v0.8.0/gitcortex-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "29feb6f862c3e3d031a92a8f538f552f59631ca1db4eda54a8596d90e2dedd3e"
     end
   end
   license "MIT"
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin":      {},
+    "aarch64-apple-darwin": {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
-    "x86_64-unknown-linux-gnu":  {},
-  }.freeze
+    "x86_64-apple-darwin": {},
+    "x86_64-unknown-linux-gnu": {}
+  }
 
   def target_triple
     cpu = Hardware::CPU.arm? ? "aarch64" : "x86_64"
